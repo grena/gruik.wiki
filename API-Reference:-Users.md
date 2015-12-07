@@ -1,6 +1,4 @@
-Here is the API reference.
-
-# Users
+# API Reference: Users
 
 1. [[Get a single user|get-a-single-user]]
 2. [[Get the authenticated user|get-the-authenticated-user]]
@@ -66,5 +64,3 @@ Status: 200 OK
 ## Update the authenticated user
 
 ## Get all users
-
-# Notes
