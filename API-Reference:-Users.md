@@ -1,5 +1,3 @@
-# API Reference: Users
-
 1. [[Get a single user|get-a-single-user]]
 2. [[Get the authenticated user|get-the-authenticated-user]]
 3. [[Update the authenticated user|update-the-authenticated-user]]
