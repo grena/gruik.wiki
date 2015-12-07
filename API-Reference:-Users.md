@@ -61,4 +61,39 @@ Status: 200 OK
 
 ## Update the authenticated user
 
+Work in progress section :wrench: 
+
 ## Get all users
+
+Lists all users, in the order that they signed up on gruik.
+
+```
+GET api/users
+```
+
+###### Parameters
+
+| Name | Type | Description |
+|---|---|---|
+|`since` | `string` | The string UUID of the last User that you've seen.|
+
+###### Response header
+
+```
+Status: 200 OK
+Link: <https://gruik.io/api/users?since="e4cb8cb6-9ac6-11e5-8f09-d43d7ef32719">; rel="next"
+```
+
+###### Response
+
+```json
+[
+  {
+    "login": "gruikos",
+    "id": "e4cb8cb6-9ac6-11e5-8f09-d43d7ef32719",
+    "url": "https://gruik.io/api/users/gruikos",
+    "html_url": "https://gruik.io/gruikos",
+    "notes_url": "https://gruik.io/api/users/gruikos/notes"
+  }
+]
+```
