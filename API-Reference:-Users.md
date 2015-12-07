@@ -1,7 +1,7 @@
-1. [Get a single user](#get-a-single-user) [[Get a single user|get-a-single-user]]
-2. [[Get the authenticated user|get-the-authenticated-user]]
-3. [[Update the authenticated user|update-the-authenticated-user]]
-4. [[Get all users|get-all-users]]
+1. [Get a single user](#get-a-single-user)
+2. [Get the authenticated user](#get-the-authenticated-user)
+3. [Update the authenticated user](#update-the-authenticated-user)
+4. [Get all users](#get-all-users)
 
 ## Get a single user
 
