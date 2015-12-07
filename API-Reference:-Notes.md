@@ -41,7 +41,6 @@ Link: <https://gruik.io/api/resource?page=2>; rel="next",
     "id": "e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719",
     "title": "My first hello world",
     "content": "#Hello world!",
-    "public": true,
     "owner": {
       "username": "gruikos",
       "id": "e4cb8cb6-9ac6-11e5-8f09-d43d7ef32719",
@@ -79,7 +78,6 @@ Status: 200 OK
   "id": "e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719",
   "title": "My first hello world",
   "content": "#Hello world!",
-  "public": true,
   "owner": {
     "username": "gruikos",
     "id": "e4cb8cb6-9ac6-11e5-8f09-d43d7ef32719",
@@ -98,7 +96,56 @@ Status: 200 OK
 
 ## Create a note
 
-Work in progress section :wrench: 
+```
+POST /gists
+```
+
+###### Input
+
+| **Name**  | **Type** | **Description**                               |
+|-----------|----------|-----------------------------------------------|
+| `content` | `string` | **Required.** The markdown content of the note. |
+| `title`   | `string` | Title of the note.                            |
+
+If no `title` is provided, title will be the unique UUID that will be generated on creation.
+
+```json
+{
+  "content": "#First chapter",
+  "title": "My small note"
+}
+```
+
+###### Response header
+
+```
+Status: 201 Created
+Location: https://gruik.io/api/notes/e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719
+```
+
+###### Response
+
+```json
+{
+  "url": "https://gruik.io/api/notes/e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719",
+  "id": "e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719",
+  "title": "My small note",
+  "content": "#First chapter",
+  "owner": {
+    "username": "gruikos",
+    "id": "e4cb8cb6-9ac6-11e5-8f09-d43d7ef32719",
+    "url": "https://gruik.io/api/users/gruikos",
+    "html_url": "https://gruik.io/gruikos",
+    "notes_url": "https://gruik.io/api/users/gruikos/notes",
+    "public_notes": 13,
+    "created_at": "2008-01-14T04:33:35Z",
+    "updated_at": "2008-01-14T04:33:35Z"
+  },
+  "html_url": "https://gruik.io/notes/e4cz8cb6-az3r-11e5-gr3n-d43d7ef32719",
+  "created_at": "2010-04-14T02:15:15Z",
+  "updated_at": "2011-06-20T11:34:15Z"
+}
+```
 
 ## Edit a note
 
